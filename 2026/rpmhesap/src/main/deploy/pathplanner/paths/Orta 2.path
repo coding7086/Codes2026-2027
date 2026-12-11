@@ -1,0 +1,77 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.043952380952382,
+        "y": 3.9918095238095246
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.793952380952382,
+        "y": 3.9918095238095246
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.3811190476190487,
+        "y": 5.935380952380952
+      },
+      "prevControl": {
+        "x": 1.1399280923096162,
+        "y": 5.869601600932923
+      },
+      "nextControl": {
+        "x": 1.6223100029284814,
+        "y": 6.001160303828981
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.5497023809523818,
+        "y": 5.935380952380952
+      },
+      "prevControl": {
+        "x": 0.7995876757387271,
+        "y": 5.9278086707207605
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "MesafeTopla",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -178.6677801461304
+  },
+  "reversed": false,
+  "folder": "IOROBOT",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

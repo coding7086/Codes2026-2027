@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.878790129356844,
+        "y": 3.98
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 8.120490949028977,
+        "y": 4.003975409838828
+      },
+      "isLocked": false,
+      "linkedName": "1.Bitiş"
+    },
+    {
+      "anchor": {
+        "x": 2.948975409836066,
+        "y": 2.035040983606557
+      },
+      "prevControl": {
+        "x": 7.036800364127382,
+        "y": 2.0350409836065566
+      },
+      "nextControl": {
+        "x": 1.5941525989384677,
+        "y": 2.035040983606557
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.2243117449690781,
+        "y": 0.9317703000914684
+      },
+      "prevControl": {
+        "x": 1.6318937121773185,
+        "y": 1.4232662017241466
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "2.Bitiş"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 2.0,
+    "maxAcceleration": 2.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 53.74616226255361
+  },
+  "reversed": false,
+  "folder": "Tolga",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

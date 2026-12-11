@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.7273504273504265,
+        "y": 7.342578347578348
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.752226357105676,
+        "y": 7.093819050025851
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.727,
+        "y": 5.405
+      },
+      "prevControl": {
+        "x": 7.688239800938596,
+        "y": 5.676324855567099
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -92.8173663837285
+  },
+  "reversed": false,
+  "folder": "IOROBOT",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 89.10679958102153
+  },
+  "useDefaultConstraints": true
+}

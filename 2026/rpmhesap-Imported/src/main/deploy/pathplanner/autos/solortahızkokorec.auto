@@ -1,0 +1,109 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "named",
+          "data": {
+            "name": "MesafeTopla"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.2
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Copy of Solw1"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "MesafeTopla"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Copy of Solw2"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Copy of Solw3"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Copy of Solw4"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "MesafeFirlat"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 2.0
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "KolKaldir"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.5
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Kolindir"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.5
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "KolKaldir"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.5
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Kolindir"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

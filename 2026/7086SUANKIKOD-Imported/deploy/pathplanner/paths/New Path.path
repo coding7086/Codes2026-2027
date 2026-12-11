@@ -1,0 +1,94 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.70625,
+        "y": 6.41375
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.101237476712255,
+        "y": 6.4388708467660685
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 4.9822500000000005,
+        "y": 5.36075
+      },
+      "prevControl": {
+        "x": 4.212000000000001,
+        "y": 6.140750000000001
+      },
+      "nextControl": {
+        "x": 5.482519224186052,
+        "y": 4.854148253988809
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.747000000000001,
+        "y": 6.286999999999999
+      },
+      "prevControl": {
+        "x": 5.901223632896026,
+        "y": 4.9883627773558965
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.0198425196850411,
+      "rotationDegrees": -87.51236158186855
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "",
+      "waypointRelativePos": 0.8453237410071942,
+      "endWaypointRelativePos": 1.3402877697841706,
+      "command": {
+        "type": "deadline",
+        "data": {
+          "commands": [
+            {
+              "type": "wait",
+              "data": {
+                "waitTime": 2.0
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 62.59242456218172
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -127.3493490446406
+  },
+  "useDefaultConstraints": true
+}

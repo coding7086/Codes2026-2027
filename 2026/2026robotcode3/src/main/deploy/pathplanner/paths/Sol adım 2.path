@@ -1,0 +1,77 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.74,
+        "y": 2.144
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.494383332180648,
+        "y": 2.0973904249
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.267364672364672,
+        "y": 1.0065868946
+      },
+      "prevControl": {
+        "x": 7.183522007266862,
+        "y": 1.4074057286
+      },
+      "nextControl": {
+        "x": 5.647193732193732,
+        "y": 0.7352621082999999
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.0373076923076927,
+        "y": 1.6138376068
+      },
+      "prevControl": {
+        "x": 2.7659829059829057,
+        "y": 0.07633048429999989
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "MesafeFirlat",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 68.19859051364823
+  },
+  "reversed": false,
+  "folder": "Demir",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

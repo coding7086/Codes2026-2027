@@ -1,0 +1,55 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "named",
+          "data": {
+            "name": "MesafeTopla"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.1
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Sagw1"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Sagw2"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Sagw3"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Sagw4"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "MesafeFirlat"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

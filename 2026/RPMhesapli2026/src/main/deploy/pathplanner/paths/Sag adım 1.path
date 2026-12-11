@@ -1,0 +1,93 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.631638176638176,
+        "y": 7.355498575498576
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.8803974741906733,
+        "y": 7.330622645743326
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.401709401709402,
+        "y": 7.355498575498576
+      },
+      "prevControl": {
+        "x": 5.045714760112329,
+        "y": 7.3787156173418635
+      },
+      "nextControl": {
+        "x": 6.590370370370371,
+        "y": 7.277977207977208
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.236381766381766,
+        "y": 6.825769230769231
+      },
+      "prevControl": {
+        "x": 6.990897435897435,
+        "y": 7.045413105413105
+      },
+      "nextControl": {
+        "x": 7.4226920947630415,
+        "y": 6.659070515901774
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.740270655270654,
+        "y": 5.908433048433048
+      },
+      "prevControl": {
+        "x": 7.985887711251369,
+        "y": 5.861825518876475
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Topla",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "Demir",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

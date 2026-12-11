@@ -1,0 +1,1 @@
+||!||Priority||1||TLX||0||TLY||0||WIDTH||25||HEIGHT||25||POSX||1.93||POSY||1.5||POSZ||-9||ANGLEX||11||ANGLEY||0||ANGLEZ||0

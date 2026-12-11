@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.132684426229508,
+        "y": 0.42868852459016354
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.106106696456038,
+        "y": 0.4752325148570388
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.5383196721311485,
+        "y": 3.030020491803279
+      },
+      "prevControl": {
+        "x": 6.112107203788103,
+        "y": 2.1627638766042496
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Mavi 1 - Hareket 1 Bitiş"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 2.0,
+    "maxAcceleration": 2.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 119.99999999999999
+  },
+  "reversed": false,
+  "folder": "Otonom - Mavi - 1",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}
